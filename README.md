@@ -10,6 +10,8 @@ This guide introduces the GKM software ecosystem. It follows the diagram
 from the bottom up, starting with reference sequences and building toward
 the applications that exchange and query genomic knowledge.
 
+For the expanded diagram, see [Wagner Lab tools](./wagner-lab/README.md).
+
 [![Dependencies among the GKM Toolkit, AnyVerse services, Python reference implementations, and biocommons tools](./projects.drawio.svg)](./projects.drawio.svg)
 
 [Open the full-size diagram](./projects.drawio.svg). Arrows point from
@@ -128,8 +130,8 @@ AnyVar extends Cat-VRS models for canonical alleles and protein sequence
 consequences. Clients can use a member allele to find the registered
 categories it belongs to. Optional
 [variant projection](https://anyvar.readthedocs.io/en/latest/features.html#variant-projection)
-uses Cool-Seq-Tool to link genomic alleles to transcript and protein
-representations.
+uses [Cool-Seq-Tool](./wagner-lab/README.md#cool-seq-tool) to link genomic
+alleles to transcript and protein representations.
 
 #### AnyVLM
 
