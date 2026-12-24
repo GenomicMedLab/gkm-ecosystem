@@ -10,7 +10,8 @@ This guide introduces the GKM software ecosystem. It follows the diagram
 from the bottom up, starting with reference sequences and building toward
 the applications that exchange and query genomic knowledge.
 
-For the expanded diagram, see [Wagner Lab tools](./wagner-lab/README.md).
+See also the [expanded diagram with Wagner Lab tools](./wagner-lab/README.md)
+and [GKM software adoption and interoperability](./implementers/README.md).
 
 [![Dependencies among the GKM Toolkit, AnyVerse services, Python reference implementations, and biocommons tools](./projects.drawio.svg)](./projects.drawio.svg)
 

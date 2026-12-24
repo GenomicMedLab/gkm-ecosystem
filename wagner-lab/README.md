@@ -2,6 +2,8 @@
 
 The right column adds three Wagner Lab tools to the [GKM ecosystem diagram](../projects.drawio.svg).
 
+See [GKM software adoption and interoperability](../implementers/README.md).
+
 [![GKM dependencies with Variation Normalizer, Cool-Seq-Tool, and agct highlighted in green](./projects.drawio.svg)](./projects.drawio.svg)
 
 [Open the full-size diagram](./projects.drawio.svg). Arrows point to
